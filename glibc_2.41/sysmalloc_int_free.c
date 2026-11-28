@@ -52,7 +52,7 @@ int main() {
 
   puts("Constants:");
   printf("chunk header \t\t= 0x%lx\n", CHUNK_HDR_SZ);
-  printf("malloc align \t\t= 0x%lx\n", MALLOC_ALIGN);
+  printf("malloc align \t\t= 0x%lx\n", (unsigned long) MALLOC_ALIGN);
   printf("page align \t\t= 0x%lx\n", PAGESIZE);
   printf("fencepost size \t\t= 0x%lx\n", FENCEPOST);
   printf("freed size \t\t= 0x%lx\n", FREED_SIZE);
